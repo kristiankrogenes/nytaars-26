@@ -76,8 +76,8 @@ window.STATS = {
 
     // Fra scorekortene (18. mai og utover)
     moro: [
-      { verdi: 3,  tekst: 'Eagles, alle slått av Kristian' },
-      { verdi: 38, tekst: 'Birdies: Kristian 17, Erik Johannes 13, Harald 5, Lars 2, Peder 1' },
+      { verdi: 3,  tekst: 'Eagles' },
+      { verdi: 38, tekst: 'Birdies' },
       { verdi: 10, enhet: 'slag', tekst: 'Verste enkelthull: Jesper på hull 13, Asker 24. mai' },
       { verdi: 14, enhet: 'hull', tekst: 'Vanskeligst på Asker: 1,83 over par i snitt' },
       { verdi: 9,  enhet: 'hull', tekst: 'Enklest på Asker: 0,93 over par i snitt' },

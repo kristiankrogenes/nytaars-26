@@ -242,7 +242,8 @@
   .hero .blur { position: absolute; inset: -60px; background-size: cover; background-position: center;
                 filter: blur(40px) brightness(0.55) saturate(1.2); }
   .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-  .gallery .jgrid { position: relative; flex: 1; min-height: 0; margin-top: 34px; }
+  .gallery { padding: 50px 60px 95px; }
+  .gallery .jgrid { position: relative; flex: 1; min-height: 0; margin-top: 24px; }
   .gallery .cell { position: absolute; border-radius: 14px; overflow: hidden; background: var(--bg-2);
                    box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
   .gallery .cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -532,9 +533,12 @@
   </section>
 
   <!-- ============ AVSLUTNING AV ÅRSGJENNOMGANG ============ -->
-  <section class="slide center" data-section="2026" data-fireworks>
-    <div class="eyebrow">Takk for i år</div>
-    <h1>Ha det, <em class="accent" style="font-style:italic">2026</em></h1>
+  <section class="slide welcome" data-section="2026" data-fireworks>
+    <div class="welcome-text">
+      <div class="eyebrow">Takk for i år</div>
+      <h1>Ha det,<br><em>2026</em></h1>
+    </div>
+    <img class="welcome-photo" style="width:772px" src="bilder-web/avlsutning/Screenshot 2026-12-31 at 14.23.18.jpg" alt="">
   </section>
 
   <!-- Legg til quiz-slides her senere -->
@@ -608,7 +612,7 @@
 
   // ----- Bilder fra mapper (bilder.js, lages av lag-bildeliste.py) -----
   const BILDER = window.BILDER || {};
-  const PER_SLIDE = 9;
+  const PER_SLIDE = 3; // maks bilder per galleri-slide – færre gir større bilder
   document.querySelectorAll('[data-photos]').forEach(slide => {
     let list = BILDER[slide.dataset.photos] || [];
     if (slide.dataset.range) {
@@ -620,12 +624,13 @@
     slide.querySelector('.photos').innerHTML =
       `<div class="hero"><div class="blur" style="background-image:url('${encodeURI(hero)}')"></div><img src="${encodeURI(hero)}" alt=""></div>`;
     if (!rest.length) return;
-    const n = Math.ceil(rest.length / PER_SLIDE), size = Math.ceil(rest.length / n);
+    // Fordel jevnt, så siste slide ikke ender med ett enslig bilde (7 → 3+2+2)
+    const n = Math.ceil(rest.length / PER_SLIDE), at = i => Math.ceil(i * rest.length / n);
     const title = esc(slide.querySelector('h2').textContent);
     const quarter = [...slide.classList].filter(c => /^q\d$/.test(c)).join(' ');
     let after = slide;
     for (let i = 0; i < n; i++) {
-      const chunk = rest.slice(i * size, (i + 1) * size);
+      const chunk = rest.slice(at(i), at(i + 1));
       const g = document.createElement('section');
       g.className = `slide gallery ${quarter}`;
       g.dataset.section = slide.dataset.section;

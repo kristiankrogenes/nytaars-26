@@ -4,8 +4,6 @@ window.BILDER = {
     "bilder-web/17mai/668965073_2164783320990732_5949030548439004139_n.jpg",
     "bilder-web/17mai/671285533_1070491586155256_3765437293614738_n.jpg",
     "bilder-web/17mai/672697113_2358834421271282_7235508976729783648_n.jpg",
-    "bilder-web/17mai/672819245_1982468583146362_7506878887345424895_n.jpg",
-    "bilder-web/17mai/672841677_1602017164675993_7814812861530710283_n.jpg",
     "bilder-web/17mai/677973713_2069673823927725_6495522761445297057_n.jpg",
     "bilder-web/17mai/681187545_1309681574639556_6202647126258240718_n.jpg",
     "bilder-web/17mai/690117335_1529412462041762_4079785501133560757_n.jpg",
@@ -19,8 +17,10 @@ window.BILDER = {
     "bilder-web/17mai/701914595_26732866299706934_5169319192871370434_n.jpg",
     "bilder-web/17mai/702290927_4550185905213887_7424400327725412396_n.jpg",
     "bilder-web/17mai/702729683_26803439499295137_6125538131950398993_n.jpg",
-    "bilder-web/17mai/703861587_26869350642733817_1678568340650483514_n.jpg",
-    "bilder-web/17mai/704680242_3020774731454543_6986753498264600828_n.jpg"
+    "bilder-web/17mai/703861587_26869350642733817_1678568340650483514_n.jpg"
+  ],
+  "avlsutning": [
+    "bilder-web/avlsutning/Screenshot 2026-12-31 at 14.23.18.jpg"
   ],
   "aw": [
     "bilder-web/aw/770362849_1461127332445600_3127813324142601806_n.jpg",
@@ -50,6 +50,9 @@ window.BILDER = {
     "bilder-web/innflytning/IMG_3372.jpg",
     "bilder-web/innflytning/IMG_3380.jpg",
     "bilder-web/innflytning/Screenshot 2026-12-30 at 17.34.02.jpg"
+  ],
+  "julebord": [
+    "bilder-web/julebord/Screenshot 2026-12-31 at 14.25.27.jpg"
   ],
   "novemberchallenge": [
     "bilder-web/novemberchallenge/3bffab14-cb86-4ed5-8f2d-1d3125be8d6b.jpg",
